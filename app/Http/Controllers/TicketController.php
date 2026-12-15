@@ -121,7 +121,7 @@ class TicketController extends Controller
 
     private function calculatePrice($priority): int
     {
-        return match($priority) {
+        return match ($priority) {
             'high' => 100,
             'medium' => 50,
             'low' => 20,
