@@ -22,6 +22,8 @@ Route::get('/', function () {
 Route::prefix('tickets')->group(function () {
     Route::get('/', [TicketController::class, 'index'])
         ->middleware('validate.ticket.params');
+    Route::get('/status/{closed}', [TicketController::class, 'index'])
+        ->middleware('validate.ticket.params');
     Route::get('/status/{status}', [TicketController::class, 'index'])
         ->middleware('validate.ticket.params');
     Route::get('/{id}', [TicketController::class, 'show'])
@@ -36,5 +38,4 @@ Route::prefix('tickets')->group(function () {
         ->where('id', '[0-9]+');
     Route::delete('/{id}', [TicketController::class, 'delete'])
         ->where('id', '[0-9]+');
-
 });
