@@ -22,8 +22,6 @@ Route::get('/', function () {
 Route::prefix('tickets')->group(function () {
     Route::get('/', [TicketController::class, 'index'])
         ->middleware('validate.ticket.params');
-    Route::get('/status/{closed}', [TicketController::class, 'index'])
-        ->middleware('validate.ticket.params');
     Route::get('/status/{status}', [TicketController::class, 'index'])
         ->middleware('validate.ticket.params');
     Route::get('/{id}', [TicketController::class, 'show'])
