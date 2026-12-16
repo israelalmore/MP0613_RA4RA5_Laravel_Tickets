@@ -36,6 +36,6 @@ Route::prefix('tickets')->group(function () {
         ->where('id', '[0-9]+');
     Route::put('/{id}', [TicketController::class, 'update'])
         ->where('id', '[0-9]+');
-    Route::delete('/{id}', [TicketController::class, 'delete'])
+    Route::delete('/{id}', [TicketController::class, 'destroy'])
         ->where('id', '[0-9]+');
 });
