@@ -94,17 +94,8 @@
     "title": "Server is down",
     "description": "the server from production is failing, error 500",
     "priority": "high",
-    "status": "Open",
+    "status": "open",
     "price": 100,
     "created_at": "2025-12-17 16:20:53"
-  },
-  {
-    "id": 12,
-    "title": "ss",
-    "description": "ss",
-    "priority": "low",
-    "status": "Open",
-    "price": 20,
-    "created_at": "2026-12-15 17:41:09"
   }
 ]
